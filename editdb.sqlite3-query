@@ -1,3 +1,0 @@
--- database: ./books.db
-
-SELECT * FROM deleted_books;
